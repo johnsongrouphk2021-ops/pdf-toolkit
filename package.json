@@ -1,0 +1,11 @@
+{
+  "name": "browser-pdf-toolkit",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "4.10.38",
+    "pdf-lib": "1.17.1"
+  }
+}
