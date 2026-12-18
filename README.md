@@ -9,3 +9,6 @@
 After deployment, try a sample PDF. In browser DevTools, open Network, wait for the app to load, then select and export the sample. The app should not send the document in a network request. Vercel still serves the page and its assets.
 
 Redaction is applied on export. Any export with marked redactions is rebuilt as page images. Transparent boxes are annotations, not redaction. Always inspect the downloaded result.
+
+## Revised controls
+Use Add PDFs and Remove PDF to manage source files. The left rail adds or selects overlays; drag an overlay or use its eight handles. The Edit panel formats added text, and right-click opens its action menu. Original PDF text and tables are not editable as objects. For normal interactive text fields, hover for Type text here and click to open the form editor. Fill the built-in fields before adding page marks. Browser clipboard permission may be needed; formatted clipboard data is kept within the editor. Links are included in ordinary PDF downloads, but not exports with redactions or JPG/PNG exports. DFKai-SB uses an installed font when available.
