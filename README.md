@@ -17,3 +17,5 @@ Use Add PDFs and Remove PDF to manage source files. The left rail adds or select
 Use Add Text: type first, click the page, then use Step 2 to format selected text. Save format for new text stores style values only in this browser (not the document text). Move or resize text boxes without changing their font size; when a box is too small, text wraps or is clipped. Number Pages supports six positions, font size and edge spacing. Page numbers are applied to all current pages.
 
 The left menu now includes an illustrated Tool Guide. It opens inside the editor without clearing the current workspace.
+
+Under Text Box Style, turn on Solid fill or Show border and choose each color separately. The colors are included in downloads and can be saved as part of the text format. A solid text-box background is not a redaction.
