@@ -12,3 +12,8 @@ Redaction is applied on export. Any export with marked redactions is rebuilt as 
 
 ## Revised controls
 Use Add PDFs and Remove PDF to manage source files. The left rail adds or selects overlays; drag an overlay or use its eight handles. The Edit panel formats added text, and right-click opens its action menu. Original PDF text and tables are not editable as objects. For normal interactive text fields, hover for Type text here and click to open the form editor. Fill the built-in fields before adding page marks. Browser clipboard permission may be needed; formatted clipboard data is kept within the editor. Links are included in ordinary PDF downloads, but not exports with redactions or JPG/PNG exports. DFKai-SB uses an installed font when available.
+
+## Version 3
+Use Add Text: type first, click the page, then use Step 2 to format selected text. Save format for new text stores style values only in this browser (not the document text). Move or resize text boxes without changing their font size; when a box is too small, text wraps or is clipped. Number Pages supports six positions, font size and edge spacing. Page numbers are applied to all current pages.
+
+The left menu now includes an illustrated Tool Guide. It opens inside the editor without clearing the current workspace.
